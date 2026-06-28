@@ -1,47 +1,65 @@
-<h1 align="center">Hi, I'm Joaquín 👋</h1>
-<h3 align="center">Full-Stack Developer · Buenos Aires, Argentina</h3>
+<h1 align="center">Hi, I'm Joaquín 👋</h1>h1>
+
+<h3 align="center">Full-Stack Developer · Buenos Aires, Argentina</h3>h3>
 
 <p align="center">
-I build production-grade web apps and SaaS products end to end — from database to UI — with a focus on AI and payment integrations.
-</p>
+  I build production SaaS products and AI-powered tools end to end — from database to UI.<br/>
+    Currently open to <strong>full-stack and AI engineering roles</strong>strong> at remote-first companies.
+</p>p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/joaquin-martinez-dev" target="_blank">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>a>
+    <a href="https://maxomart.vercel.app" target="_blank">
+          <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    </a>a>
+    <a href="https://cobraorvex.com" target="_blank">
+          <img src="https://img.shields.io/badge/Orvex%20Live-6D28D9?style=for-the-badge&logo=rocket&logoColor=white" />
+    </a>a>
+</p>p>
 
 ---
 
-### 🧰 Tech Stack
+## 🚀 Featured Projects
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### [Orvex](https://cobraorvex.com) — Multi-tenant POS SaaS · *live in production*
+Point-of-sale platform for Argentine businesses, shipped end to end. Multi-tenant architecture, electronic invoicing via AFIP/ARCA, payments via MercadoPago, and OpenAI GPT-4o features.
+**Stack:** Next.js · TypeScript · PostgreSQL · Prisma · OpenAI
 
----
+### [AI Appointment Booking Bot](https://github.com/maxomart/ai-appointment-bot) — Conversational AI agent
+Books and sells appointments 24/7 across WhatsApp, Telegram and web. Natural language understanding via GPT-4o, real-time Google Calendar sync, zero human intervention.
+**Stack:** Python · FastAPI · OpenAI GPT-4o · PostgreSQL
 
-### 🚀 Featured Projects
-
-**🟣 Orvex — Multi-tenant POS SaaS** · _live in production_ · [cobraorvex.com](https://cobraorvex.com)
-A point-of-sale platform for Argentine businesses, built and shipped end to end. Multi-tenant architecture with electronic invoicing via **AFIP/ARCA**, online payments through **MercadoPago**, and **OpenAI GPT-4o** features. Stack: Next.js, TypeScript, Prisma, PostgreSQL.
-
-**🏥 Neuromedical Center — Reception Management System**
-Front-desk and patient-reception system for a medical center. Authentication, role-based access and CRUD operations. Stack: Next.js, Prisma, Auth.js, PostgreSQL.
-
-**🤖 AI Booking Bot — GPT-4o reservations assistant**
-Conversational bot that books and manages reservations 24/7 using OpenAI GPT-4o. Natural-language scheduling integrated into messaging channels. Stack: Python, OpenAI API.
-
-**🐝 Hornet — Security Scanner**
-A security scanner for detecting vulnerabilities and surfacing risks in web targets. Focused on practical, automated security checks.
+### [Hornet](https://github.com/maxomart/hornet) — Multi-agent security scanner
+CLI tool that orchestrates parallel agents to detect XSS, SQLi and injection vulnerabilities. Supports authenticated scanning and generates JSON/HTML reports.
+**Stack:** Python · asyncio
 
 ---
 
-### 📫 Get in touch
+## 🛠 Tech Stack
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaco4084@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cobraorvex.com)
+<p align="left">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+    <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+    <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" />
+    <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
+</p>p>
 
 ---
 
-<p align="center"><i>Open to full-stack roles and freelance projects.</i></p>
+## 📬 Get in touch
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/joaquin-martinez-dev)
+- - 🌐 [Portfolio](https://maxomart.vercel.app)
+  - - 🟣 [Orvex — live product](https://cobraorvex.com)
+   
+    - *Open to full-stack and AI engineering roles — remote, worldwide.*
+    - 
+  </strong>
