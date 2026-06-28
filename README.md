@@ -5,7 +5,7 @@
 I build production SaaS products and AI-powered tools end to end — from database to UI.
 Currently open to **full-stack and AI engineering roles** at remote-first companies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaqu%C3%ADn-p%C3%A9rez-romero-273894300)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquin-maxomart)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://maxomart.vercel.app)
 [![Orvex Live](https://img.shields.io/badge/Orvex%20Live-6D28D9?style=for-the-badge&logo=rocket&logoColor=white)](https://cobraorvex.com)
 
@@ -44,7 +44,7 @@ CLI tool that orchestrates parallel agents to detect XSS, SQLi and injection vul
 
 ## 📬 Get in touch
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/joaqu%C3%ADn-p%C3%A9rez-romero-273894300)
+- 💼 [LinkedIn](https://www.linkedin.com/in/joaquin-maxomart)
 - 🌐 [Portfolio](https://maxomart.vercel.app)
 - 🟣 [Orvex](https://cobraorvex.com) — live product
 
